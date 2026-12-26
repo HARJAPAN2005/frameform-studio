@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frameform · Creative studio</title><link rel="stylesheet" href="/style.css"><script type="module" src="/studio.js"></script></head>
+<body>
+<aside><div class="brand"><i></i>Frameform</div>
+<button id="new"><b>＋</b> New creation</button>
+<h4>RECENT</h4><nav></nav>
+<footer>Stored in this browser<br><button id="delete">Delete current chat</button></footer></aside>
+<main><header><button id="toggle" aria-label="Toggle sidebar">☰</button><strong>Creative studio</strong><button id="mode">Local preview</button></header>
+<section>
+<div id="welcome">
+<div class="spark">✳︎</div>
+<h1>What will you <em>create?</em></h1>
+<p id="intro">Choose a photo to edit, or upload your own.</p>
+</div>
+<div id="thread" aria-live="polite"></div>
+<form id="composer">
+<div id="attachment"></div>
+<textarea aria-label="Creative prompt" placeholder="Try “warmer with more contrast”…" maxlength="2400" rows="2"></textarea>
+<div class="tools"><input type="file" hidden accept="image/png,image/jpeg,image/webp">
+<button id="add" type="button" title="Add an image" aria-label="Add an image">＋</button>
+<span id="type">Photo edit</span><button aria-label="Send" id="send">↑</button></div>
+</form>
+<div id="status" role="status"></div>
+<div id="ideas"><h4>TRY A STARTING POINT</h4><div class="grid"></div></div>
+</section></main>
+<dialog><form method="dialog"><h2 id="title"></h2><p id="detail"></p><input id="pass" type="password" placeholder="Studio pass" aria-label="Studio pass"><button value="ok">Done</button></form></dialog>
+</body></html>
